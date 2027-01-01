@@ -1,0 +1,2034 @@
+{
+ "hexgrid": {
+  "clone": "5fd4c474dd870108a754b241",
+  "name": "5.11 Tactical Hexgrid plate carrier",
+  "bundle": "assets/content/items/equipment/armor_custom_hexgrid/item_equipment_armor_custom_hexgrid.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "armor_custom_hexgrid_d"
+  ],
+  "cut": "",
+  "put": "({})"
+ },
+ "b45_armor": {
+  "clone": "68948a95d8f2b85fb705e2a6",
+  "name": "6B45 body armor (EMR)",
+  "bundle": "assets/content/items/equipment/armor_6b45/item_equipment_armor_6b45.bundle",
+  "has": [
+   "emr"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_6B45_d"
+  ],
+  "cut": "(EMR)",
+  "put": "({})"
+ },
+ "pm_armor": {
+  "clone": "6a7d8987b8903961a50d4f70",
+  "name": "Blue Force Gear PLATEminus V2 body armor (Wolf Gray)",
+  "bundle": "assets/content/items/equipment/armor_bfg_plateminus/item_equipment_armor_bfg_plateminus_gry.bundle",
+  "has": [
+   "wolf_gray",
+   "coyote"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "black",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_bfg_plateminus_gry_d"
+  ],
+  "cut": "(Wolf Gray)",
+  "put": "({})"
+ },
+ "defender2": {
+  "clone": "5e9dacf986f774054d6b89f4",
+  "name": "FORT Defender-2 body armor",
+  "bundle": "assets/content/items/equipment/armor_def2/item_equipment_armor_def2.bundle",
+  "has": [
+   "olive_drab"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_def2_d"
+  ],
+  "cut": "",
+  "put": "({})"
+ },
+ "redut_m": {
+  "clone": "5ca2151486f774244a3b8d30",
+  "name": "FORT Redut-M body armor",
+  "bundle": "assets/content/items/equipment/armor_redut_m/item_equipment_armor_redut_m.bundle",
+  "has": [
+   "olive_drab",
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "armor_Redut_M_dif"
+  ],
+  "cut": "",
+  "put": "({})"
+ },
+ "hexatac": {
+  "clone": "63737f448b28897f2802b874",
+  "name": "Hexatac HPC Plate Carrier (MultiCam Black)",
+  "bundle": "assets/content/items/equipment/armor_hexatac/item_equipment_armor_hexatac.bundle",
+  "has": [
+   "multicam_black",
+   "multicam"
+  ],
+  "make": [
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Armor_HEXATAC_HPC_PlateCarrier_d"
+  ],
+  "cut": "(MultiCam Black)",
+  "put": "({})"
+ },
+ "trooper": {
+  "clone": "5c0e655586f774045612eeb2",
+  "name": "HighCom Trooper TFO body armor (MultiCam)",
+  "bundle": "assets/content/items/equipment/armor_trooper/item_equipment_armor_trooper.bundle",
+  "has": [
+   "multicam",
+   "coyote"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_trooper_diff"
+  ],
+  "cut": "(MultiCam)",
+  "put": "({})"
+ },
+ "iotv_assault": {
+  "clone": "5b44cf1486f77431723e3d05",
+  "name": "IOTV Gen4 body armor (Assault Kit, MultiCam)",
+  "bundle": "assets/content/items/equipment/armor_iotv_1/item_equipment_armor_iotv_1.bundle",
+  "has": [
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_iotv_d"
+  ],
+  "cut": "(Assault Kit, MultiCam)",
+  "put": "(Assault Kit, {})"
+ },
+ "iotv_full": {
+  "clone": "5b44cd8b86f774503d30cba2",
+  "name": "IOTV Gen4 body armor (Full Protection Kit, MultiCam)",
+  "bundle": "assets/content/items/equipment/armor_iotv/item_equipment_armor_iotv.bundle",
+  "has": [
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_iotv_d"
+  ],
+  "cut": "(Full Protection Kit, MultiCam)",
+  "put": "(Full Protection Kit, {})"
+ },
+ "iotv_mobility": {
+  "clone": "5b44d0de86f774503d30cba8",
+  "name": "IOTV Gen4 body armor (High Mobility Kit, MultiCam)",
+  "bundle": "assets/content/items/equipment/armor_iotv_2/item_equipment_armor_iotv_2.bundle",
+  "has": [
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_iotv_d"
+  ],
+  "cut": "(High Mobility Kit, MultiCam)",
+  "put": "(High Mobility Kit, {})"
+ },
+ "slick": {
+  "clone": "5e4abb5086f77406975c9342",
+  "name": "LBT-6094A Slick Plate Carrier (Black)",
+  "bundle": "assets/content/items/equipment/armor_slick/ar_slick.bundle",
+  "has": [
+   "coyote",
+   "black",
+   "olive_drab"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "ar_slick_d"
+  ],
+  "cut": "(Black)",
+  "put": "({})"
+ },
+ "thor": {
+  "clone": "60a283193cb70855c43a381d",
+  "name": "NFM THOR Integrated Carrier body armor",
+  "bundle": "assets/content/items/equipment/armor_custom_thorintcar/item_equipment_armor_custom_thorintcar.bundle",
+  "has": [
+   "coyote"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Armor_THOR_INTEGRATED_CARRIER_d"
+  ],
+  "cut": "",
+  "put": "({})"
+ },
+ "korund": {
+  "clone": "5f5f41476bdad616ad46d631",
+  "name": "NPP KlASS Korund-VM body armor (Black)",
+  "bundle": "assets/content/items/equipment/armor_korundvm/item_equipment_armor_korundvm.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "armor_korundvm_d"
+  ],
+  "cut": "(Black)",
+  "put": "({})"
+ },
+ "b13": {
+  "clone": "5c0e51be86f774598e797894",
+  "name": "6B13 assault armor (Flora)",
+  "bundle": "assets/content/items/equipment/armor_6b13/item_equipment_armor_6b13_flora.bundle",
+  "has": [
+   "flora",
+   "emr"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_6b13_LOD0_flora"
+  ],
+  "cut": "(Flora)",
+  "put": "({})"
+ },
+ "b23_1": {
+  "clone": "5c0e5bab86f77461f55ed1f3",
+  "name": "6B23-1 body armor (EMR)",
+  "bundle": "assets/content/items/equipment/armor_6b23/item_equipment_armor_6b23_digital.bundle",
+  "has": [
+   "emr"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_6b23_digital_diff"
+  ],
+  "cut": "(EMR)",
+  "put": "({})"
+ },
+ "b23_2": {
+  "clone": "5c0e57ba86f7747fa141986d",
+  "name": "6B23-2 body armor (Mountain Flora)",
+  "bundle": "assets/content/items/equipment/armor_6b23/item_equipment_armor_6b23_mflora.bundle",
+  "has": [],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_6b23_mflora_dif"
+  ],
+  "cut": "(Mountain Flora)",
+  "put": "({})"
+ },
+ "b43": {
+  "clone": "545cdb794bdc2d3a198b456a",
+  "name": "6B43 Zabralo-Sh body armor (EMR)",
+  "bundle": "assets/content/items/equipment/armor_6b34/item_equipment_armor_6b34.bundle",
+  "has": [
+   "emr"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_6B34_diff"
+  ],
+  "cut": "(EMR)",
+  "put": "({})"
+ },
+ "zhuk": {
+  "clone": "5c0e625a86f7742d77340f62",
+  "name": "BNTI Zhuk body armor (EMR)",
+  "bundle": "assets/content/items/equipment/armor_zhuk6a/item_equipment_armor_zhuk6a.bundle",
+  "has": [
+   "emr"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_zhuk6a_diff"
+  ],
+  "cut": "(EMR)",
+  "put": "({})"
+ },
+ "gladiator_armor": {
+  "clone": "69d3708c8d8009073d0a9df4",
+  "name": "FORT Gladiator-S plate carrier (Gray)",
+  "bundle": "assets/content/items/equipment/armor_gladiator_s/item_equipment_armor_gladiator_s.bundle",
+  "has": [
+   "wolf_gray"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_gladiator_s_d"
+  ],
+  "cut": "(Gray)",
+  "put": "(Body Armor, {})"
+ },
+ "redut_t5": {
+  "clone": "5ca21c6986f77479963115a7",
+  "name": "FORT Redut-T5 body armor (Smog)",
+  "bundle": "assets/content/items/equipment/armor_redut_t5/item_equipment_armor_redut_t5.bundle",
+  "has": [],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "armor_Redut_T5_dif"
+  ],
+  "cut": "(Smog)",
+  "put": "({})"
+ },
+ "otv": {
+  "clone": "64abd93857958b4249003418",
+  "name": "Interceptor OTV body armor (UCP)",
+  "bundle": "assets/content/items/equipment/armor_otv_ucp/item_equipment_armor_otv_ucp.bundle",
+  "has": [
+   "woodland"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Armor_OTV_UCP_d"
+  ],
+  "cut": "(UCP)",
+  "put": "({})"
+ },
+ "alpha": {
+  "clone": "592c2d1a86f7746dbe2af32a",
+  "name": "ANA Tactical Alpha chest rig (Olive Drab)",
+  "bundle": "assets/content/items/equipment/rig_alpha/item_equipment_rig_alpha.bundle",
+  "has": [
+   "multicam",
+   "olive_drab"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "ANATactical2[Albedo]"
+  ],
+  "cut": "(Olive Drab)",
+  "put": "({})"
+ },
+ "blackrock": {
+  "clone": "5648a69d4bdc2ded0b8b457b",
+  "name": "BlackRock chest rig (Gray)",
+  "bundle": "assets/content/items/equipment/rig_blackrock/item_equipment_rig_blackrock.bundle",
+  "has": [
+   "wolf_gray"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "razgruz_dif_001"
+  ],
+  "cut": "(Gray)",
+  "put": "({})"
+ },
+ "d3crx_cb": {
+  "clone": "6a7c84c2bcddc78fbd0f04b6",
+  "name": "Haley Strategic D3CRX Chest Harness (Coyote Brown)",
+  "bundle": "assets/content/items/equipment/rig_d3crx_coyote_mc/item_equipment_d3crx_coyote.bundle",
+  "has": [
+   "coyote",
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_d3crx_coyote_d"
+  ],
+  "cut": "(Coyote Brown)",
+  "put": "(Gen 2, {})"
+ },
+ "d3crx": {
+  "clone": "5d5d85c586f774279a21cbdb",
+  "name": "Haley Strategic D3CRX Chest Harness (Ranger Green)",
+  "bundle": "assets/content/items/equipment/rig_d3crx/item_equipment_rig_d3crx.bundle",
+  "has": [
+   "ranger_green",
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "CR_D3CRX_d"
+  ],
+  "cut": "(Ranger Green)",
+  "put": "({})"
+ },
+ "lbt1961": {
+  "clone": "5e9db13186f7742f845ee9d3",
+  "name": "LBT-1961A Load Bearing Chest Rig (MAS Grey)",
+  "bundle": "assets/content/items/equipment/rig_bearing/item_equipment_rig_bearing.bundle",
+  "has": [
+   "wolf_gray",
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_rig_bearing_d"
+  ],
+  "cut": "(MAS Grey)",
+  "put": "({})"
+ },
+ "tv104": {
+  "clone": "5ab8dab586f77441cd04f2a2",
+  "name": "WARTECH MK3 TV-104 chest rig (MultiCam)",
+  "bundle": "assets/content/items/equipment/rig_mk3/item_equipment_rig_mk3.bundle",
+  "has": [
+   "multicam",
+   "atacs_fg"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora"
+  ],
+  "color_textures": [
+   "Razgruz_DM"
+  ],
+  "cut": "(MultiCam)",
+  "put": "({})"
+ },
+ "khamelion": {
+  "clone": "63611865ba5b90db0c0399d1",
+  "name": "Azimut SS \"Khamelion\" chest harness (Olive)",
+  "bundle": "assets/content/items/equipment/rig_boss_zryachi/item_equipment_rig_boss_zryachi.bundle",
+  "has": [
+   "olive_drab"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "rig_Boss_Zryachi_d"
+  ],
+  "cut": "(Olive)",
+  "put": "({})"
+ },
+ "zhuk_rig": {
+  "clone": "603648ff5a45383c122086ac",
+  "name": "Azimut SS Zhuk chest harness (Black)",
+  "bundle": "assets/content/items/equipment/rig_azimut/item_equipment_rig_azimut_black.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_rig_azimut_black_d"
+  ],
+  "cut": "(Black)",
+  "put": "({})"
+ },
+ "commando": {
+  "clone": "5c0e9f2c86f77432297fe0a3",
+  "name": "BlackHawk! Commando chest harness (Black)",
+  "bundle": "assets/content/items/equipment/rig_commando/item_equipment_rig_commando_black.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_rig_commando_black_diff"
+  ],
+  "cut": "(Black)",
+  "put": "({})"
+ },
+ "tenspeed": {
+  "clone": "6a7b44d6609e0bad000de84d",
+  "name": "Blue Force Gear Ten-Speed SF Chest Rig (Ranger Green)",
+  "bundle": "assets/content/items/equipment/rig_ten_speed_sf_chest/item_equipment_rig_ten_speed_sf_chest.bundle",
+  "has": [
+   "ranger_green"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_rig_ten_speed_sf_chest_d"
+  ],
+  "cut": "(Ranger Green)",
+  "put": "({})"
+ },
+ "thunderbolt": {
+  "clone": "5f5f41f56760b4138443b352",
+  "name": "Direct Action Thunderbolt compact chest rig (Shadow Grey)",
+  "bundle": "assets/content/items/equipment/rig_thunderbolt/item_equipment_rig_thunderbolt.bundle",
+  "has": [
+   "wolf_gray",
+   "ranger_green"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "olive_drab",
+   "coyote",
+   "black",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "rig_thunderbolt_d"
+  ],
+  "cut": "(Shadow Grey)",
+  "put": "({})"
+ },
+ "triton": {
+  "clone": "5ca20abf86f77418567a43f2",
+  "name": "Dynaforce Triton M43-A chest harness (Black)",
+  "bundle": "assets/content/items/equipment/rig_triton/item_equipment_rig_triton.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "CR_Triton_dif"
+  ],
+  "cut": "(Black)",
+  "put": "({})"
+ },
+ "bssmk1": {
+  "clone": "5fd4c60f875c30179f5d04c2",
+  "name": "Gear Craft GC-BSS-MK1 chest rig (A-TACS FG)",
+  "bundle": "assets/content/items/equipment/rig_bssmk1/item_equipment_rig_bssmk1.bundle",
+  "has": [
+   "atacs_fg"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora"
+  ],
+  "color_textures": [
+   "rig_bssmk1_d"
+  ],
+  "cut": "(A-TACS FG)",
+  "put": "({})"
+ },
+ "microrig": {
+  "clone": "5d5d8ca986f7742798716522",
+  "name": "SOE Micro Rig (MultiCam)",
+  "bundle": "assets/content/items/equipment/rig_micro_rig_series/item_equipment_rig_micro.bundle",
+  "has": [
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "CR_Micro_Rig_Series_d"
+  ],
+  "cut": "(MultiCam)",
+  "put": "({})"
+ },
+ "bankrobber": {
+  "clone": "5e4abc1f86f774069619fbaa",
+  "name": "Spiritus Systems Bank Robber chest rig (MultiCam Black)",
+  "bundle": "assets/content/items/equipment/rig_bankrobber/cr_bankrobber.bundle",
+  "has": [
+   "multicam_black"
+  ],
+  "make": [
+   "multicam",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "cr_bankrobber_d"
+  ],
+  "cut": "(MultiCam Black)",
+  "put": "({})"
+ },
+ "sprofi_ak": {
+  "clone": "60a621c49c197e4e8c4455e6",
+  "name": "Stich Profi Chest Rig MK2 (Assault, A-TACS FG)",
+  "bundle": "assets/content/items/equipment/rig_sprofi_mk2_ak/item_equipment_rig_sprofi_mk2_ak.bundle",
+  "has": [
+   "atacs_fg"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora"
+  ],
+  "color_textures": [
+   "BFG_Trauma_Kit_d",
+   "Pouch_HSGI_Pistol_TACO_Single_d",
+   "Pouch_PRS3_molle_d",
+   "Pouch_Wartech_d",
+   "VTAC_Shotgun_Ammo_Pouch_d",
+   "magazine_d",
+   "pouch_5_shells_molle_stick_D",
+   "pouch_AK_3_platform_d",
+   "pouch_rdg_molle_d",
+   "sprofi_d"
+  ],
+  "cut": "(Assault, A-TACS FG)",
+  "put": "(Assault, {})"
+ },
+ "sprofi_smg": {
+  "clone": "60a6220e953894617404b00a",
+  "name": "Stich Profi Chest Rig MK2 (Recon, A-TACS FG)",
+  "bundle": "assets/content/items/equipment/rig_sprofi_mk2_smg/item_equipment_rig_sprofi_mk2_smg.bundle",
+  "has": [
+   "atacs_fg",
+   "emr"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "flora"
+  ],
+  "color_textures": [
+   "HSGI_M3T_Multi-Mission_d",
+   "Pouch_MP5_bungee_cover_single_d",
+   "Pouch_PRG2_molle_d",
+   "Pouch_PRS3_molle_d",
+   "Pouch_SPEED_RELOAD-PISTOL_d",
+   "Pouch_SPEED_RELOAD-SMG_d",
+   "magazine_d",
+   "pouch_VTAC_d",
+   "pouch_rdg_molle_d",
+   "sprofi_d"
+  ],
+  "cut": "(Recon, A-TACS FG)",
+  "put": "(Recon, {})"
+ },
+ "sh112": {
+  "clone": "5929a2a086f7744f4b234d43",
+  "name": "UMTBS 6Sh112 Scout-Sniper chest rig (EMR)",
+  "bundle": "assets/content/items/equipment/rig_6sh112/item_equipment_rig_6sh112.bundle",
+  "has": [
+   "emr"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_rig_6sh112_d"
+  ],
+  "cut": "(EMR)",
+  "put": "({})"
+ },
+ "mppv": {
+  "clone": "5df8a42886f77412640e2e75",
+  "name": "Velocity Systems MPPV Multi-Purpose Patrol Vest (Wolf Grey)",
+  "bundle": "assets/content/items/equipment/rig_patrol/item_equipment_rig_patrol.bundle",
+  "has": [
+   "wolf_gray"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_rig_patrol_d"
+  ],
+  "cut": "(Wolf Grey)",
+  "put": "({})"
+ },
+ "tv109": {
+  "clone": "59e7643b86f7742cbf2c109a",
+  "name": "WARTECH TV-109 + TV-106 chest rig (A-TACS FG)",
+  "bundle": "assets/content/items/equipment/rig_tv109/item_equipment_rig_tv109.bundle",
+  "has": [
+   "atacs_fg"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora"
+  ],
+  "color_textures": [
+   "Razgruz-R1_diffuse"
+  ],
+  "cut": "(A-TACS FG)",
+  "put": "({})"
+ },
+ "zulu": {
+  "clone": "64be7095047e826eae02b0c1",
+  "name": "Zulu Nylon Gear M4 Reduced Signature Chest Rig (Ranger Green)",
+  "bundle": "assets/content/items/equipment/rig_rscr_zulu/item_equipment_rig_rscr_zulu.bundle",
+  "has": [
+   "ranger_green"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Razgruz_Zulu M4 Reduced Signature Chest Rig (RSCR)_d"
+  ],
+  "cut": "(Ranger Green)",
+  "put": "({})"
+ },
+ "tactec": {
+  "clone": "5b44cad286f77402a54ae7e5",
+  "name": "5.11 Tactical TacTec plate carrier (Ranger Green)",
+  "bundle": "assets/content/items/equipment/rig_carriertactec/item_equipment_rig_carriertactec.bundle",
+  "has": [
+   "ranger_green"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_rig_carrierTactec_d"
+  ],
+  "cut": "(Ranger Green)",
+  "put": "({})"
+ },
+ "b45_assault": {
+  "clone": "68948b118c57a8a52301d7ae",
+  "name": "6B45 armored rig (Assault, EMR)",
+  "bundle": "assets/content/items/equipment/armor_6b45/item_equipment_armor_6b45_03.bundle",
+  "has": [
+   "emr"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_6B45_d",
+   "item_equipment_armor_6B45_03_d"
+  ],
+  "cut": "(Assault, EMR)",
+  "put": "(Assault, {})"
+ },
+ "b45_general": {
+  "clone": "68948ad72c87773b9f06d73f",
+  "name": "6B45 armored rig (General Purpose, EMR)",
+  "bundle": "assets/content/items/equipment/armor_6b45/item_equipment_armor_6b45_01.bundle",
+  "has": [
+   "emr"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_6B45_d",
+   "item_equipment_armor_6B45_01_d"
+  ],
+  "cut": "(General Purpose, EMR)",
+  "put": "(General Purpose, {})"
+ },
+ "b45_medic": {
+  "clone": "68948aebd8f2b85fb705e2b0",
+  "name": "6B45 armored rig (Medic, EMR)",
+  "bundle": "assets/content/items/equipment/armor_6b45/item_equipment_armor_6b45_02.bundle",
+  "has": [
+   "emr"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_6B45_d",
+   "item_equipment_armor_6B45_02_d"
+  ],
+  "cut": "(Medic, EMR)",
+  "put": "(Medic, {})"
+ },
+ "m1": {
+  "clone": "5c0e722886f7740458316a57",
+  "name": "ANA Tactical M1 plate carrier (OD Green)",
+  "bundle": "assets/content/items/equipment/rig_m1/item_equipment_rig_m1.bundle",
+  "has": [
+   "olive_drab",
+   "emr"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_rig_m1_diff",
+   "item_equipment_rig_m1_1_diff"
+  ],
+  "cut": "(OD Green)",
+  "put": "({})"
+ },
+ "m2": {
+  "clone": "5ab8dced86f774646209ec87",
+  "name": "ANA Tactical M2 plate carrier (OD Green)",
+  "bundle": "assets/content/items/equipment/rig_m2/item_equipment_rig_m2.bundle",
+  "has": [
+   "olive_drab"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "rig_anatactical3_2_dif",
+   "rig_anatactical3_dif"
+  ],
+  "cut": "(OD Green)",
+  "put": "({})"
+ },
+ "skanda": {
+  "clone": "5d5d87f786f77427997cfaef",
+  "name": "Ars Arma A18 Skanda plate carrier (MultiCam)",
+  "bundle": "assets/content/items/equipment/armor_ars_arma_a18/item_equipment_armor_a18.bundle",
+  "has": [
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "CR_Ars_Arma_A18_d"
+  ],
+  "cut": "(MultiCam)",
+  "put": "({})"
+ },
+ "arscpc": {
+  "clone": "5e4ac41886f77406a511c9a8",
+  "name": "Ars Arma CPC MOD.1 plate carrier (A-TACS FG)",
+  "bundle": "assets/content/items/equipment/rig_arscpc/cr_arscpc.bundle",
+  "has": [
+   "atacs_fg"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora"
+  ],
+  "color_textures": [
+   "CR_arscpc_d"
+  ],
+  "cut": "(A-TACS FG)",
+  "put": "({})"
+ },
+ "pm_extreme": {
+  "clone": "6a7c845c1fa6226c17096359",
+  "name": "Blue Force Gear PLATEminus V2 Plate Carrier (Coyote Brown)",
+  "bundle": "assets/content/items/equipment/rig_plateminus_extreme/item_equipment_armor_plateminus_extreme.bundle",
+  "has": [
+   "coyote"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_plateminus_extreme_d",
+   "item_equipment_armor_plateminus_extreme_base_d"
+  ],
+  "cut": "(Coyote Brown)",
+  "put": "(Extreme, {})"
+ },
+ "pm_milspec": {
+  "clone": "6a7c84862369e59dd30712f6",
+  "name": "Blue Force Gear PLATEminus V2 Plate Carrier (MultiCam)",
+  "bundle": "assets/content/items/equipment/rig_plateminus_misplec/item_equipment_armor_plateminus_milspec.bundle",
+  "has": [
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_plateminus_milspec_d",
+   "item_equipment_armor_plateminus_milspec_base_d"
+  ],
+  "cut": "(MultiCam)",
+  "put": "(MilSpec, {})"
+ },
+ "pm_advanced": {
+  "clone": "6a7b45c3400bf8420f0e06fe",
+  "name": "Blue Force Gear PLATEminus V2 Plate Carrier (Wolf Gray)",
+  "bundle": "assets/content/items/equipment/rig_plateminus_advanced/item_equipment_armor_plateminus_advanced.bundle",
+  "has": [
+   "wolf_gray"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_plateminus_advanced_d",
+   "item_equipment_armor_plateminus_advanced_base_d"
+  ],
+  "cut": "(Wolf Gray)",
+  "put": "(Advanced, {})"
+ },
+ "osprey_assault": {
+  "clone": "60a3c70cde5f453f634816a3",
+  "name": "CQC Osprey MK4A plate carrier (Assault, MTP)",
+  "bundle": "assets/content/items/equipment/rig_custom_osprey_assault/item_equipment_rig_custom_osprey_assault.bundle",
+  "has": [
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Pouch_SPEED_RELOAD-RIFLE_d",
+   "pouch_prg1_molle_d",
+   "tourniquet_d",
+   "Pouch_HSGI_Pistol_TACO_double_d",
+   "pouch_firstaidkit_large_molle_d",
+   "Esstac_Double_KYWI_556_Mag_Pouch_d",
+   "Multipurpose_pouch_Molle_d",
+   "Pouch_VOG_5_Molle_d",
+   "magazine_d",
+   "Pouch_PRS3_molle_d",
+   "holder_d",
+   "Armor_mat_d"
+  ],
+  "cut": "(Assault, MTP)",
+  "put": "(Assault, {})"
+ },
+ "osprey_protection": {
+  "clone": "60a3c68c37ea821725773ef5",
+  "name": "CQC Osprey MK4A plate carrier (Protection, MTP)",
+  "bundle": "assets/content/items/equipment/rig_custom_osprey_defence/item_equipment_rig_custom_osprey_defence.bundle",
+  "has": [
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "pouch_rdg_molle_d",
+   "HSGI_M3T_Multi-Mission_d",
+   "tourniquet_d",
+   "VTAC_Shotgun_Ammo_Pouch_d",
+   "Esstac_Double_KYWI_556_Mag_Pouch_d",
+   "magazine_d",
+   "Pouch_GP_9X7X3_MARITIME_d",
+   "Pouch_TAC_RELOAD_PISTOL_POUCH _MK_II_d",
+   "Pouch_PRS3_molle_d",
+   "holder_d",
+   "Armor_mat_d"
+  ],
+  "cut": "(Protection, MTP)",
+  "put": "(Protection, {})"
+ },
+ "avs": {
+  "clone": "544a5caa4bdc2d1a388b4568",
+  "name": "Crye Precision AVS plate carrier (Ranger Green)",
+  "bundle": "assets/content/items/equipment/rig_cryeavs/item_equipment_rig_cryeavs.bundle",
+  "has": [
+   "multicam",
+   "ranger_green"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "tactical_vest_d"
+  ],
+  "cut": "(Ranger Green)",
+  "put": "({})"
+ },
+ "jpc": {
+  "clone": "693fd0e9deee848f70054999",
+  "name": "Crye Precision JPC Plate Carrier (MultiCam)",
+  "bundle": "assets/content/items/equipment/rig_jpc_first_gen_mil_spec_v1/item_equipment_rig_jpc_first_gen_mil_spec_v1.bundle",
+  "has": [
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_rig_jpc_first_gen_mil_spec_v1_2_d",
+   "item_equipment_rig_jpc_first_gen_mil_spec_v1_1_d"
+  ],
+  "cut": "(MultiCam)",
+  "put": "({})"
+ },
+ "rbav": {
+  "clone": "628dc750b910320f4c27a732",
+  "name": "ECLiPSE RBAV-AF plate carrier (Ranger Green)",
+  "bundle": "assets/content/items/equipment/rig_bae_rbav_af/item_equipment_rig_bae_rbav_af.bundle",
+  "has": [
+   "ranger_green"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Pouch_PRS3_molle_d",
+   "pistol_taco_d",
+   "item_equipment_rig_bae_rbav_af_d",
+   "Pouch_5_shells_molle_stick_d",
+   "tourniquet_d",
+   "Pouch SPEED RELOAD - PISTOL_d",
+   "Pouch_PRG2_molle_d",
+   "Esstac_M4_KYWI_Single_Mag_Pouch_d",
+   "magazine_d",
+   "BFG_Trauma_Kit_d",
+   "Pouch_The_Dangler_d",
+   "Pouch_VSS_2_MOLLE_d"
+  ],
+  "cut": "(Ranger Green)",
+  "put": "({})"
+ },
+ "mmac": {
+  "clone": "61bc85697113f767765c7fe7",
+  "name": "Eagle Industries MMAC plate carrier (Ranger Green)",
+  "bundle": "assets/content/items/equipment/rig_mmac/item_equipment_rig_mmac.bundle",
+  "has": [
+   "ranger_green"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "rig_mmac_d",
+   "tourniquet_d",
+   "Pouch_POLYMER_TACO_d",
+   "magazine_d",
+   "SVD_molle_open_d",
+   "Patch_d",
+   "Pouch SPEED RELOAD - PISTOL_mmac_d"
+  ],
+  "cut": "(Ranger Green)",
+  "put": "({})"
+ },
+ "gladiator_light": {
+  "clone": "69d27ebeb855150a70092ba3",
+  "name": "FORT Gladiator-S plate carrier (Lightweight, MultiCam)",
+  "bundle": "assets/content/items/equipment/rig_gladiator_s_light_multicam/item_equipment_armor_gladiator_s_light_mltcm.bundle",
+  "has": [
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_gladiator_s_light_mltcm_base_d",
+   "item_equipment_armor_gladiator_s_light_mltcm_items_d"
+  ],
+  "cut": "(Lightweight, MultiCam)",
+  "put": "(Lightweight, {})"
+ },
+ "gladiator": {
+  "clone": "69d28cdc274c032dd804afe0",
+  "name": "FORT Gladiator-S plate carrier (MultiCam)",
+  "bundle": "assets/content/items/equipment/rig_gladiator_s_mltcm/item_equipment_armor_gladiator_s_mltcm.bundle",
+  "has": [
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_gladiator_s_mltcm_items_d",
+   "item_equipment_armor_gladiator_s_mltcm_base_d"
+  ],
+  "cut": "(MultiCam)",
+  "put": "({})"
+ },
+ "fcpc": {
+  "clone": "689479cb47e5acd1e10be986",
+  "name": "Ferro Concepts FCPC V5 Plate Carrier (Black Division)",
+  "bundle": "assets/content/items/equipment/rig_bd2_ferro/item_equipment_armor_bd2_ferro.bundle",
+  "has": [
+   "coyote"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_BD2_ferro_items_d",
+   "item_equipment_armor_BD2_ferro_d"
+  ],
+  "cut": "(Black Division)",
+  "put": "({})"
+ },
+ "siege": {
+  "clone": "68947a4be4bf255d1b0ca746",
+  "name": "First Spear Siege-R Optimized M.A.S.S. Plate Carrier (Black Division)",
+  "bundle": "assets/content/items/equipment/rig_bd4_firstspear/item_equipment_armor_bd4_firstspear.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_BD4_firstspear_d",
+   "item_equipment_armor_BD4_firstspear_items_1_d",
+   "item_equipment_armor_BD4_firstspear_items_2_d"
+  ],
+  "cut": "(Black Division)",
+  "put": "({})"
+ },
+ "strandhogg": {
+  "clone": "61bcc89aef0f505f0c6cd0fc",
+  "name": "First Spear Strandhogg plate carrier (Ranger Green)",
+  "bundle": "assets/content/items/equipment/rig_strandhogg/item_equipment_rig_strandhogg.bundle",
+  "has": [
+   "ranger_green",
+   "multicam_black"
+  ],
+  "make": [
+   "multicam",
+   "woodland",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Pouch_PRG2_molle_strandhogg_d",
+   "45mag_d",
+   "BFG_Trauma_Kit_d",
+   "Pouch_The_Dangler_d",
+   "magazine_d",
+   "Pouch_PRS3_molle_strandhogg_d",
+   "pistol_taco_d",
+   "rig_strandhogg_d",
+   "Pouch SPEED RELOAD - RIFLE_strandhogg_d"
+  ],
+  "cut": "(Ranger Green)",
+  "put": "({})"
+ },
+ "bagariy": {
+  "clone": "628d0618d1ba6e4fa07ce5a4",
+  "name": "NPP KlASS Bagariy plate carrier (EMR)",
+  "bundle": "assets/content/items/equipment/rig_bagarii/rig_bagarii.bundle",
+  "has": [
+   "emr"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "rig_bagarii_d",
+   "pouch_2ak-103_molle_d",
+   "pouch_rdg_molle_d",
+   "pouch_prg1_molle_d",
+   "pouch_pkm1_molle_EMR_d",
+   "Pouch_AK_combined_double_pouch_d",
+   "Patch BEAR_d",
+   "Pouch_VOG_5_Molle_d",
+   "magazine_d",
+   "Pouch_HSGI Pistol TACO double_d"
+  ],
+  "cut": "(EMR)",
+  "put": "({})"
+ },
+ "banshee": {
+  "clone": "639343fce101f4caa40a4ef3",
+  "name": "Shellback Tactical Banshee plate carrier (A-TACS AU)",
+  "bundle": "assets/content/items/equipment/rig_shellback_tactical_banshee/item_equipment_rig_shellback_tactical_banshee.bundle",
+  "has": [],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Pouch SPEED RELOAD - RIFLE_d",
+   "pouch_firstaidkit_large_molle_d",
+   "Pouch_TAC_RELOAD_PISTOL_POUCH _MK_II_D",
+   "vip-garmin_d",
+   "Pouch_Multi-2-EOT0_d",
+   "tourniquet_d",
+   "Pouch_GP_9X7X3_MARITIME_d",
+   "patches_d",
+   "polymer_mini_pistol_taco_d",
+   "magazine_d",
+   "rig_Shellback_Tactical_Banshee_d"
+  ],
+  "cut": "(A-TACS AU)",
+  "put": "({})"
+ },
+ "lv119_v1": {
+  "clone": "689479a4a733b1602007e2eb",
+  "name": "Spiritus Systems LV-119 Plate Carrier (Black Division V1)",
+  "bundle": "assets/content/items/equipment/rig_bd1_spiritus/item_equipment_armor_bd1_spiritus.bundle",
+  "has": [
+   "wolf_gray"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_BD1_spiritus_pouches_d",
+   "item_equipment_armor_BD1_spiritus_d"
+  ],
+  "cut": "(Black Division V1)",
+  "put": "(V1, {})"
+ },
+ "lv119_v2": {
+  "clone": "689479eb30cc5ba7be00f5ff",
+  "name": "Spiritus Systems LV-119 Plate Carrier (Black Division V2)",
+  "bundle": "assets/content/items/equipment/rig_bd3_spiritus/item_equipment_armor_bd3_spiritus.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_BD3_spiritus_items_d",
+   "item_equipment_armor_BD3_spiritus_d"
+  ],
+  "cut": "(Black Division V2)",
+  "put": "(V2, {})"
+ },
+ "lv119_ice": {
+  "clone": "69e2441a18cb3157560855ec",
+  "name": "Spiritus Systems LV-119 Plate Carrier (MultiCam Black)",
+  "bundle": "assets/content/items/equipment/rig_spiritus_icebreaker/item_equipment_armor_spiritus_icebreaker.bundle",
+  "has": [
+   "multicam_black"
+  ],
+  "make": [
+   "multicam",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_armor_spiritus_icebreaker_1_d",
+   "item_equipment_armor_spiritus_icebreaker_2_d"
+  ],
+  "cut": "(MultiCam Black)",
+  "put": "(Icebreaker, {})"
+ },
+ "stich_v2": {
+  "clone": "66b6296d7994640992013b17",
+  "name": "Stich Profi Plate Carrier V2 (Black)",
+  "bundle": "assets/content/items/equipment/rig_stich_profi_plate_carrier_v2/item_equipment_rig_stich_profi_plate_carrier_v2.bundle",
+  "has": [
+   "black",
+   "atacs_fg",
+   "coyote"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "wolf_gray",
+   "emr",
+   "flora"
+  ],
+  "color_textures": [
+   "rig_stich_profi_plate_carrier_v2_attachment_d",
+   "item_equipment_rig_stich_profi_plate_carrier_v2_d"
+  ],
+  "cut": "(Black)",
+  "put": "({})"
+ },
+ "stich_mod2b": {
+  "clone": "6a7c8531bcddc78fbd0f04c1",
+  "name": "Stich Profi Stich Defense mod.2 plate carrier (Cleanup Crew)",
+  "bundle": "assets/content/items/equipment/rig_stich_defence_mod_2_od/item_equipment_rig_stich_defence_mod2_od_blk.bundle",
+  "has": [
+   "atacs_fg"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora"
+  ],
+  "color_textures": [
+   "item_equipment_rig_stich_defence_mod2_od_blk_d",
+   "item_equipment_rig_stich_defence_mod2_od_pouch_blk_d"
+  ],
+  "cut": "(Cleanup Crew)",
+  "put": "(Cleanup Crew, {})"
+ },
+ "stich_mod2": {
+  "clone": "66b6295178bbc0200425f995",
+  "name": "Stich Profi Stich Defense mod.2 plate carrier (MultiCam)",
+  "bundle": "assets/content/items/equipment/rig_stich_defence_mod_2/item_equipment_rig_stich_defence_mod_2.bundle",
+  "has": [
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "rig_stich_defence_mod_2_attachment_d",
+   "rig_stich_defence_mod_2_d",
+   "patch_d"
+  ],
+  "cut": "(MultiCam)",
+  "put": "({})"
+ },
+ "tt_mk3": {
+  "clone": "66b6295a8ca68c6461709efa",
+  "name": "Tasmanian Tiger Plate Carrier MKIII (Coyote Brown)",
+  "bundle": "assets/content/items/equipment/armor_tt_platecarrier_mk3/item_equipment_armor_tt_platecarrier_mk3.bundle",
+  "has": [
+   "coyote"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Armor_TT_PlateCarrier_MK3_d",
+   "Armor_TT_PlateCarrier_MK3_attachment_d"
+  ],
+  "cut": "(Coyote Brown)",
+  "put": "({})"
+ },
+ "tv110": {
+  "clone": "5c0e746986f7741453628fe5",
+  "name": "WARTECH TV-110 plate carrier (Coyote)",
+  "bundle": "assets/content/items/equipment/rig_tv110/item_equipment_rig_tv110.bundle",
+  "has": [
+   "coyote"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_rig_tv110_diff"
+  ],
+  "cut": "(Coyote)",
+  "put": "({})"
+ },
+ "mbss": {
+  "clone": "64a5366719bab53bd203bf33",
+  "name": "Eagle Allied Industries MBSS plate carrier (Coyote Brown)",
+  "bundle": "assets/content/items/equipment/rig_mbss/item_equipment_rig_mbss.bundle",
+  "has": [
+   "coyote"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Armor_MBSS_d",
+   "Armor_MBSS_Pouch_02_d",
+   "Armor_MBSS_Pouch_01_d"
+  ],
+  "cut": "(Coyote Brown)",
+  "put": "({})"
+ },
+ "tt_sk": {
+  "clone": "628cd624459354321c4b7fa2",
+  "name": "Tasmanian Tiger SK plate carrier (MultiCam Black)",
+  "bundle": "assets/content/items/equipment/rig_tt_plate_carrier/item_equipment_rig_tt_plate_carrier.bundle",
+  "has": [
+   "multicam_black"
+  ],
+  "make": [
+   "multicam",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_rig_TT_plate_carrier_d",
+   "Pouch_MP5_bungee_cover_single_d",
+   "magazine_d",
+   "Pouch_MP5_bungee_cover_double_d"
+  ],
+  "cut": "(MultiCam Black)",
+  "put": "({})"
+ },
+ "tv115": {
+  "clone": "64a536392d2c4e6e970f4121",
+  "name": "WARTECH TV-115 plate carrier (Olive Drab)",
+  "bundle": "assets/content/items/equipment/rig_tv115/item_equipment_rig_tv115.bundle",
+  "has": [
+   "olive_drab",
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Armor_Wartech_TV-115_d"
+  ],
+  "cut": "(Olive Drab)",
+  "put": "({})"
+ }
+}
