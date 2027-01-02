@@ -27,7 +27,7 @@ public record ModMetaData : IModMetadata
     public string ModGuid { get; init; } = "com.northforgedev.dripordrown.armorandrigs";
     public string Name { get; init; } = "Drip Or Drown - Armor & Rigs";
     public string Author { get; init; } = "NorthForgeDev";
-    public SemanticVersioning.Version Version { get; init; } = new("1.0.0");
+    public SemanticVersioning.Version Version { get; init; } = new("1.0.1");
     public Range SptVersion { get; init; } = new("~5.0.0");
     public string License { get; init; } = "CC BY-NC-SA 4.0";
     public bool HasPrepatcher { get; init; }
@@ -236,12 +236,56 @@ public class GearLoader(CustomItemService items, TemplateTable templates, Global
             }
         }
 
+        copies.AddRange(MissingPresets());
         foreach (var copy in copies)
         {
             globals.ItemPresets[copy.Id] = copy;
         }
 
         return copies.Where(copy => copy.Encyclopedia is not null).Select(copy => copy.Encyclopedia).Distinct().Count();
+    }
+
+    /// <summary>
+    /// The game has no preset for armor it never sells, such as the LV-119 that only Wedge wears. Its new colors are on the flea, so
+    /// they get one made from their own slots: every insert that must be in it, and the plates the game names as the usual ones.
+    /// </summary>
+    private List<Preset> MissingPresets()
+    {
+        var made = new List<Preset>();
+        var known = globals.ItemPresets.Values.Select(preset => preset.Encyclopedia).OfType<MongoId>().ToHashSet();
+        foreach (var color in Variants.ByOriginal.Where(pair => !known.Contains(pair.Key)).SelectMany(pair => pair.Value))
+        {
+            var slots = (templates.Items[color].Properties?.Slots ?? []).ToList();
+            if (!slots.Any(slot => slot.Required))
+            {
+                continue;
+            }
+
+            var root = PresetId(color, "root");
+            var parts = new List<Item> { new() { Id = root, Template = color } };
+            foreach (var slot in slots)
+            {
+                var filter = slot.Properties.Filters.FirstOrDefault();
+                MongoId? part = filter?.Plate ?? (slot.Required && filter?.Filter.Count > 0 ? filter.Filter.First() : (MongoId?)null);
+                if (part is { } insert && templates.Items.ContainsKey(insert))
+                {
+                    parts.Add(new Item { Id = PresetId(color, $"slot:{slot.Name}"), Template = insert, ParentId = root.ToString(), SlotId = slot.Name });
+                }
+            }
+
+            made.Add(new Preset
+            {
+                Id = PresetId(color, "preset"),
+                Type = "Preset",
+                ChangeWeaponName = false,
+                Name = $"{templates.Items[color].Name} Standard",
+                Parent = root,
+                Items = parts,
+                Encyclopedia = color
+            });
+        }
+
+        return made;
     }
 
     /// <summary>A quest that asks for an original, or wants it worn or not worn, takes its new colors the same way.</summary>
